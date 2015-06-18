@@ -1,1 +1,1 @@
-Welcome to the myzsh wiki!
+Things to come soon.
